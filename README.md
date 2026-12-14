@@ -44,7 +44,11 @@ Basta abrir o `index.html` no navegador — não precisa de build nem servidor. 
 
 ```
 oliveira/
-└── index.html   # página completa (HTML + CSS + JS embutidos)
+├── index.html              # página completa (HTML + CSS + JS embutidos)
+├── favicon.svg / .ico      # ícone da aba do navegador (losango de vidro)
+├── favicon.png / -32.png   # versões PNG do ícone
+├── apple-touch-icon.png    # ícone ao adicionar à tela inicial (iOS)
+└── manifest.webmanifest    # PWA básico: nome, cores e ícones
 ```
 
 ---

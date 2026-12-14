@@ -1,0 +1,14 @@
+{
+  "name": "Oliveira Vidros — Vidraçaria",
+  "short_name": "Oliveira Vidros",
+  "description": "Box de banheiro, sacada envidraçada, espelhos sob medida e vidro temperado. Orçamento pelo WhatsApp (32) 99164-6173.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0e2b2e",
+  "theme_color": "#0e2b2e",
+  "icons": [
+    { "src": "favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "favicon-32.png", "sizes": "32x32", "type": "image/png", "purpose": "any" }
+  ]
+}
