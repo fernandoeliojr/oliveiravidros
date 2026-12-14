@@ -50,7 +50,17 @@ header.scrolled .menu{color:var(--petrol)}
 .btn.dark:hover{background:var(--petrol2)}
 .burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer;z-index:70}
 header.scrolled .burger{color:var(--petrol)}
-@media(max-width:860px){.menu{display:none}.burger{display:block}.menu.open{display:flex;position:absolute;top:72px;left:20px;right:20px;flex-direction:column;background:var(--petrol);color:#fff;padding:22px;border-radius:18px;gap:16px}.nav .btn{display:none}}
+@media(max-width:860px){
+  .nav{padding:14px 0}
+  .menu{display:none}
+  .burger{display:grid;place-items:center;width:42px;height:42px;min-width:42px;border-radius:12px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:20px;line-height:1;backdrop-filter:blur(8px)}
+  header.scrolled .burger{background:var(--petrol);border-color:var(--petrol);color:#fff}
+  .nav .btn{display:none}
+  .menu.open{display:flex;position:absolute;top:calc(100% + 6px);left:auto;right:20px;width:min(230px,72vw);z-index:65;flex-direction:column;gap:1px;background:rgba(8,26,28,.96);color:#fff;padding:7px;border-radius:14px;border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 32px rgba(4,12,13,.34)}
+  .menu.open a{display:flex;align-items:center;min-height:36px;padding:7px 10px;border-radius:9px;font-size:.88rem;font-weight:600;color:#fff!important;opacity:1}
+  .menu.open a:hover,.menu.open a:active{background:rgba(255,255,255,.12);text-decoration:none}
+  header.scrolled .menu.open{color:#fff}
+}
 
 /* hero */
 .hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
@@ -249,7 +259,23 @@ dialog.lb::backdrop{background:rgba(4,12,13,.82);backdrop-filter:blur(8px)}
 }
 @media(max-width:860px){
   .menu.open{color:#fff}
-  .menu.open a{padding:8px 0}
+}
+/* iOS (Safari/WebKit): painel menor ainda que no Android/desktop estreito */
+@supports (-webkit-touch-callout: none){
+  @media(max-width:480px){
+    .wrap{width:calc(100% - 32px)}
+    .menu.open{width:min(190px,62vw);right:16px;padding:6px;border-radius:12px;box-shadow:0 10px 24px rgba(4,12,13,.28)}
+    .menu.open a{min-height:34px;padding:6px 9px;font-size:.85rem;border-radius:8px}
+    .burger{width:38px;height:38px;min-width:38px;font-size:18px;border-radius:10px}
+    .nav{padding:10px 0}
+    .logo{font-size:.95rem}
+    .logo-mark{width:36px;height:36px;border-radius:10px;font-size:16px}
+    .hero-inner{padding:104px 14px 36px}
+    .hero h1{font-size:clamp(1.95rem,10vw,2.6rem)}
+    .hero p.lead{font-size:.98rem}
+    .svc-preview{height:56vw;min-height:220px}
+    section{padding:56px 0}
+  }
 }
 </style>
 </head>
