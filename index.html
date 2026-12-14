@@ -205,7 +205,7 @@ select option{color:#111}
 .faq details p{padding:0 22px 22px;color:var(--muted)}
 
 /* cta */
-.cta{position:relative;border-radius:32px;overflow:hidden;color:#fff;padding:64px 44px;background:url('https://images.unsplash.com/photo-1600210492486-724fe5c45289?q=80&w=1800&auto=format&fit=crop') center/cover}
+.cta{position:relative;border-radius:32px;overflow:hidden;color:#fff;padding:64px 44px;background:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1800&auto=format&fit=crop') center/cover}
 .cta::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,26,28,.88),rgba(8,26,28,.45))}
 .cta>*{position:relative}
 .cta h2{font-size:clamp(2rem,4.5vw,3.4rem);max-width:16ch}
@@ -485,7 +485,7 @@ dialog.lb::backdrop{background:rgba(4,12,13,.82);backdrop-filter:blur(8px)}
       </div>
       <div><h4>Contato</h4>
         <a href="https://wa.me/5532991646173" target="_blank" rel="noopener">WhatsApp (32) 99164-6173</a>
-        <a href="tel:+5532991646173">Ligar agora</a>
+        <a href="https://wa.me/5532991646173?text=Ol%C3%A1%2C%20Bruno!%20Quero%20falar%20sobre%20um%20projeto." target="_blank" rel="noopener">Chamar no WhatsApp</a>
         <a href="#orcamento">Simular orçamento</a><a href="#projetos">Ver projetos</a>
       </div>
     </div>
@@ -522,7 +522,7 @@ const SERVICES=[
  {name:'Espelhos sob medida',tag:'Amplia ambientes',desc:'Espelhos grandes, bisotados ou orgânicos, feitos na medida exata da sua parede.',img:'https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=1800&auto=format&fit=crop',cap:'Espelho sob medida com acabamento bisotado',msg:'Olá Bruno! Quero um orçamento de ESPELHO SOB MEDIDA.'},
  {name:'Portas e divisórias de vidro',tag:'Privacidade + luz',desc:'Portas jateadas e divisórias para escritórios e interiores: privacidade sem escurecer o ambiente.',img:'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1800&auto=format&fit=crop',cap:'Divisórias de vidro para escritório',msg:'Olá Bruno! Quero um orçamento de PORTA/DIVISÓRIA DE VIDRO.'},
  {name:'Guarda-corpo e escadas',tag:'Segurança',desc:'Guarda-corpo de vidro temperado/laminado com fixação adequada e visual limpo, conforme a norma.',img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1800&auto=format&fit=crop',cap:'Guarda-corpo de vidro em escada moderna',msg:'Olá Bruno! Quero um orçamento de GUARDA-CORPO DE VIDRO.'},
- {name:'Esquadrias e área gourmet',tag:'Visual industrial',desc:'Esquadrias pretas com vidro para fachadas e área gourmet fechada: conforto térmico e estética.',img:'https://images.unsplash.com/photo-1600210492486-724fe5c45289?q=80&w=1800&auto=format&fit=crop',cap:'Área gourmet com esquadrias de vidro',msg:'Olá Bruno! Quero um orçamento de ESQUADRIAS/ÁREA GOURMET com vidro.'},
+ {name:'Esquadrias e área gourmet',tag:'Visual industrial',desc:'Esquadrias pretas com vidro para fachadas e área gourmet fechada: conforto térmico e estética.',img:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1800&auto=format&fit=crop',cap:'Área gourmet com esquadrias de vidro',msg:'Olá Bruno! Quero um orçamento de ESQUADRIAS/ÁREA GOURMET com vidro.'},
 ];
 const svcList=$('#svcList');
 svcList.innerHTML=SERVICES.map((s,i)=>`<article class="svc${i===0?' active':''}" data-i="${i}" tabindex="0" role="button" aria-label="Ver ${s.name}">
@@ -564,7 +564,7 @@ const PROJECTS=[
  {t:'Sacada envidraçada com vista',c:'Proteção sem perder a vista',cat:'sacada',wide:1,img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1800&auto=format&fit=crop'},
  {t:'Espelho que amplia o ambiente',c:'Banheiro + iluminação',cat:'espelhos',img:'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1400&auto=format&fit=crop'},
  {t:'Banheiro clean com box incolor',c:'Acabamento minimalista',cat:'banheiro',img:'https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1400&auto=format&fit=crop'},
- {t:'Área gourmet fechada em vidro',c:'Conforto para receber',cat:'sacada',img:'https://images.unsplash.com/photo-1600210492486-724fe5c45289?q=80&w=1400&auto=format&fit=crop'},
+ {t:'Área gourmet fechada em vidro',c:'Conforto para receber',cat:'sacada',img:'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1400&auto=format&fit=crop'},
  {t:'Divisórias de vidro para escritório',c:'Amplitude corporativa',cat:'comercial',img:'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1400&auto=format&fit=crop'},
  {t:'Espelho sob medida do chão ao teto',c:'Sala com luz ampliada',cat:'espelhos',img:'https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=1400&auto=format&fit=crop'},
  {t:'Fachada e esquadrias pretas',c:'Visual industrial sofisticado',cat:'comercial',wide:1,img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1800&auto=format&fit=crop'},
