@@ -218,7 +218,7 @@ footer h4{font-family:'Sora';color:#fff;margin-bottom:14px}
 footer a{display:block;padding:5px 0;opacity:.85}
 footer a:hover{opacity:1;text-decoration:underline}
 .atlas{border-top:1px solid rgba(255,255,255,.14);padding:26px 10px 34px;text-align:center}
-.atlas::before{content:"";display:block;width:28px;height:1px;background:rgba(255,255,255,.7);margin:0 auto 10px;transform:translateX(calc(50% + 90px))}
+.atlas-inner{display:inline-flex;flex-direction:column;align-items:center}
 .atlas span{font-family:'Josefin Sans';font-size:11px;letter-spacing:.04em}
 @media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
 
@@ -489,7 +489,7 @@ dialog.lb::backdrop{background:rgba(4,12,13,.82);backdrop-filter:blur(8px)}
         <a href="#orcamento">Simular orçamento</a><a href="#projetos">Ver projetos</a>
       </div>
     </div>
-    <div class="atlas"><span>© Direitos reservados - Atlas System</span></div>
+    <div class="atlas"><div class="atlas-inner"><span>© Direitos reservados - Atlas System</span></div></div>
   </div>
 </footer>
 
